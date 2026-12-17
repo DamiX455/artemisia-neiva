@@ -3,17 +3,20 @@
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#30040c">
 <link rel="preload" as="image" href="./foto/capas.webp" fetchpriority="high">
 <title>Artemisia · Repostería de autor en Neiva | Concepto independiente</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle fill='%23440012' cx='32' cy='32' r='32'/%3E%3Ctext fill='%23ffe2bc' font-family='serif' font-style='italic' x='14' y='48' font-size='47'%3EA%3C/text%3E%3C/svg%3E">  <script type="module" crossorigin src="./assets/index-D2-_uTye.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CXv7nzfz.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle fill='%23440012' cx='32' cy='32' r='32'/%3E%3Ctext fill='%23ffe2bc' font-family='serif' font-style='italic' x='14' y='48' font-size='47'%3EA%3C/text%3E%3C/svg%3E">  <script type="module" crossorigin src="./assets/index-C2fgk37O.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CtcpAZhp.css">
 </head>
 <body><a href="#taller" class="skip">Saltar la animación e ir al taller</a>
 <svg class="symbols" aria-hidden="true"><defs>
 <symbol id="cherries" viewBox="0 0 68 64"><g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 37C29 32 39 20 41 5Q42 28 50 34M40 9Q23 2 12 16Q26 21 40 9ZM42 11Q52 6 62 19Q49 21 42 11Z"/><path d="M16 37C2 30-3 55 15 59S35 34 21 36L16 37ZM50 34C33 30 32 56 50 57S69 32 56 33Z"/><path d="M9 45Q9 40 13 40M42 44Q42 39 46 38"/></g></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H22M14 4L22 12 14 20" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol></defs></svg>
+<nav id="floating" aria-label="Recorrido" hidden>
+<button id="open-nav" aria-controls="chapters" aria-expanded="false" aria-label="Menú de secciones" title="Menú de secciones"><svg aria-hidden="true"><use href="#cherries"/></svg><span></span></button>
+<div id="chapters" hidden><a href="#inicio">Portada</a><a href="#carta">Colección</a><a href="#sabores">Sabores</a><a href="#taller">Taller</a><a href="#regalo">Para regalar</a><a href="#cotizar">Cotizar</a><a href="#final">Mi caja</a></div></nav>
 <main>
 <div id="inicio"></div><section id="historia" aria-label="La historia de una torta">
 <div class="cinema">
-<div class="set" aria-hidden="true"><img class="curtain" src="./foto/fondo.webp" alt="" fetchpriority="high"><div class="shade"></div></div>
+<div class="set" aria-hidden="true"><img class="curtain" src="./foto/fondo.webp" alt="" fetchpriority="high"><div class="shade"></div><div class="sunbeam"></div><div class="sugar"></div><div class="macro"></div></div>
 <section id="portada">
 <header class="mast"><a class="brand" href="#inicio"><svg><use href="#cherries"/></svg>Artemisia</a>
 <nav><a href="#sabores">Sabores</a><a href="#carta">Colección</a><a href="#regalo">Para regalar</a></nav>
@@ -52,11 +55,11 @@
 </div></section>
 <section id="sabores" aria-label="Carta de sabores">
  <div class="tasting">
-  <div class="tasting-photo">
+  <div class="tasting-photo"><div class="ganache" aria-hidden="true"></div>
    <div id="slices" aria-hidden="true"></div>
    <div class="plating">
     <span class="signature"><svg aria-hidden="true"><use href="#cherries"/></svg>Artemisia</span>
-    <div role="group" aria-label="Vista de la torta" class="show-cut"><button aria-pressed="true">Porción</button><button aria-pressed="false">Completa</button></div>
+    <div role="group" aria-label="Vista de la torta" class="show-cut"><button aria-pressed="true">Porción</button><button aria-pressed="false">Detalle</button><button aria-pressed="false">Completa</button></div>
    </div>
    <div class="plates">
     <button id="prev" aria-label="Sabor anterior"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
@@ -69,6 +72,7 @@
    <div class="flavor-story">
     <div class="taste-title"><h2 aria-live="polite"></h2><div class="etch" aria-hidden="true"></div></div>
     <p class="taste-notes"></p>
+    <div class="palate"><span>Dulzor <i></i></span><span>Intensidad <i></i></span><em></em></div>
    </div>
    <div class="cream-pick">
     <h3>Elige tu relleno</h3>
@@ -129,8 +133,9 @@
   </div>
   <section class="step" hidden>
    <label>Crema de relleno<select id="cream"></select></label>
+   <div class="ink-controls" role="group" aria-label="Color del nombre"><span>Color del nombre</span></div>
    <fieldset><legend>Detalles para pedir</legend><div id="decor"></div></fieldset>
-   <p class="muted">La imagen muestra el nombre. Confirmaremos los pisos y la decoración al cotizar.</p>
+   <p class="muted">Vista de referencia. Los pisos y el acabado se confirman al cotizar.</p>
    <div class="row"><button id="undo">Deshacer</button><button id="reset">Reiniciar diseño</button></div>
   </section>
   <section class="step" hidden><div class="recap"></div>
@@ -151,8 +156,10 @@
 </section>
 <section id="regalo"></section>
 <section id="cotizar" aria-label="Pedir una cotización"></section>
-<section id="final"><div class="last"><div id="closing"><img src="./foto/regalo.webp" alt="Caja de regalo con torta de corazón y cupcakes" loading="lazy"></div>
-<div><p class="label">Un detalle para compartir</p><h2>Que se cumpla<br>tu <em>deseo.</em></h2><button class="primary" id="share">Compartir diseño</button><p id="shareStatus" role="status"></p><a class="repeat" href="#inicio">Volver al inicio ↑</a></div></div></section>
+<section id="final"><div class="last"><div id="closing" role="img" aria-label="Tu torta en una caja de regalo">
+<div class="package"><div class="packed"><div class="top-cake"></div><img class="writing" alt=""></div><div class="lid"></div></div>
+</div>
+<div><p class="label">Un detalle para compartir</p><h2>Que se cumpla<br>tu <em>deseo.</em></h2><p id="finish-name"></p><div class="send-order"><button class="primary" id="share">Compartir diseño</button><button id="finish-order">Cotizar por WhatsApp ↗</button></div><p id="shareStatus" role="status"></p><a class="repeat" href="#inicio">Volver al inicio ↑</a></div></div></section>
 </main>
 <footer><a class="brand" href="#inicio"><svg><use href="#cherries"/></svg>Artemisia</a><div><a href="https://instagram.com/artemisiareposteria">Instagram ↗</a><a href="https://www.facebook.com/artemisiareposteria">Facebook ↗</a><a href="https://linktr.ee/artemisiareposteria">Sabores y condiciones ↗</a></div><small>Neiva, Huila · Propuesta independiente de diseño</small></footer></body></html>
 
