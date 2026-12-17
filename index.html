@@ -3,8 +3,8 @@
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#30040c">
 <link rel="preload" as="image" href="./foto/capas.webp" fetchpriority="high">
 <title>Artemisia · Repostería de autor en Neiva | Concepto independiente</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle fill='%23440012' cx='32' cy='32' r='32'/%3E%3Ctext fill='%23ffe2bc' font-family='serif' font-style='italic' x='14' y='48' font-size='47'%3EA%3C/text%3E%3C/svg%3E">  <script type="module" crossorigin src="./assets/index-l57VVz5i.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-3Qjsf7Bm.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle fill='%23440012' cx='32' cy='32' r='32'/%3E%3Ctext fill='%23ffe2bc' font-family='serif' font-style='italic' x='14' y='48' font-size='47'%3EA%3C/text%3E%3C/svg%3E">  <script type="module" crossorigin src="./assets/index-fb6P71yo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C7li206c.css">
 </head>
 <body><a href="#taller" class="skip">Saltar la animación e ir al taller</a>
 <svg class="symbols" aria-hidden="true"><defs>
@@ -56,29 +56,65 @@
 <button id="try">Elegir para mi torta ↗</button>
 <div class="tasteFoot"><button id="prev" aria-label="Sabor anterior">←</button><span class="count"></span><button id="next" aria-label="Siguiente sabor">→</button></div></div>
 </div></section>
-<section id="taller">
-<div class="bench"><div class="bench-head"><span>Tu diseño</span><output id="live-name"></output></div>
-<div id="custom"><div class="cake-photo"><img src="./foto/rosa.webp" alt="Torta de corazón con crema rosa y cerezas" loading="lazy"><span class="dedication"></span></div></div>
-<div class="photo-nav"><button id="earlier" aria-label="Diseño anterior">←</button><span id="photo-title">Corazón rosa</span><button id="later" aria-label="Diseño siguiente">→</button></div>
-</div>
-<div class="editor">
-<p class="label">El taller de Artemisia</p><h2>Hazla <em>tuya.</em></h2>
-<div class="choices" role="group" aria-label="Pasos del diseño"><button aria-pressed="true">01 · Sabor</button><button aria-pressed="false">02 · Decoración</button><button aria-pressed="false">03 · Pedido</button></div>
-<section class="step"><div class="pair"><label>Sabor<select id="sabor"></select></label><label>Pisos<select id="pisos"><option>1</option><option>2</option><option>3</option></select></label></div>
-<label>Porciones <output id="number"></output><input type="range" id="porciones" min="2" max="32" step="1" value="12"></label>
-<fieldset class="looks"><legend>Diseño de referencia</legend><div class="references"></div></fieldset>
-</section><section class="step" hidden>
-<label>Crema de relleno<select id="cream"></select></label>
-<label>Dedicatoria<input type="text" maxlength="24" placeholder="Ej. Feliz cumple, Sofi" id="words"></label>
-<fieldset><legend>Detalles para pedir</legend><div id="decor"></div></fieldset>
-<p class="muted">La fotografía es una referencia. Incluiremos tus detalles en el mensaje.</p>
-<div class="row"><button id="undo">Deshacer</button><button id="reset">Reiniciar diseño</button></div>
-</section><section class="step" hidden><div class="recap"></div>
-<div class="budget"><span>Valor del pedido</span><strong>Por cotizar</strong></div>
-<small>La pastelería te confirmará el precio y la disponibilidad según el diseño y la fecha.</small>
-<div class="orderbuttons"><button class="primary" id="apply">Cotizar este diseño ↗</button><button id="save">Guardar imagen ↓</button></div></section><button type="button" id="continue">Elegir decoración →</button>
-<div class="status" role="status"></div>
-</div>
+<section id="taller" aria-labelledby="work-title">
+ <div class="bench">
+  <div class="bench-head">
+   <div class="signature"><svg aria-hidden="true"><use href="#cherries"/></svg> Artemisia</div>
+   <button id="zoom-cake" aria-label="Ampliar mi torta" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div id="custom">
+   <div class="portrait-cake">
+    <img class="confection" src="./foto/rosa.webp" alt="Torta de corazón con crema rosa y cerezas" loading="lazy">
+    <button class="dedicate" aria-label="Escribir sobre la torta"><img class="ink" alt=""></button>
+   </div>
+  </div>
+  <div class="photo-nav">
+   <div class="caption-cake"><output id="live-name"></output><span id="photo-title">Corazón rosa</span></div>
+   <button id="earlier" aria-label="Sabor anterior"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+   <button id="later" aria-label="Sabor siguiente"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+ </div>
+ <div class="editor">
+  <p class="atelier">El taller de Artemisia</p>
+  <h2 id="work-title">Hazla <em>tuya.</em></h2>
+  <div class="choices" role="group" aria-label="Pasos del diseño"><button aria-pressed="true">01 · Sabor</button><button aria-pressed="false">02 · Decoración</button><button aria-pressed="false">03 · Pedido</button></div>
+  <section class="step">
+   <fieldset class="looks"><legend>Elige el sabor</legend><div class="references"></div></fieldset>
+   <select id="sabor" aria-label="Sabor" hidden></select>
+  </section>
+  <div class="letterbox">
+   <label for="words">Nombre o dedicatoria</label>
+   <div class="inscribe">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 12-12a3 3 0 0 1 4 4L8 19l-5 1zm10-10 4 4M13 20h8"/></svg>
+    <input type="text" maxlength="24" placeholder="Escribe sobre la torta" id="words" autocomplete="off" enterkeyhint="done">
+    <span id="characters" aria-hidden="true">0/24</span>
+    <div class="scripts" role="group" aria-label="Estilo de letra"><button aria-label="Letra manuscrita" title="Manuscrita" aria-pressed="true">Aa</button><button aria-label="Letra clásica" title="Clásica" aria-pressed="false">Aa</button></div>
+   </div>
+  </div>
+  <div class="quantities">
+   <div><span id="qty-label">Porciones</span><div class="stepper" role="group" aria-labelledby="qty-label"><button id="minus" aria-label="Una porción menos">−</button><input id="porciones" aria-label="Porciones" type="number" inputmode="numeric" min="2" max="32" value="12"><button id="plus" aria-label="Una porción más">+</button></div></div>
+   <div><span id="level-label">Pisos</span><div class="levels" role="group" aria-labelledby="level-label"><button aria-pressed="true">1</button><button aria-pressed="false">2</button><button aria-pressed="false">3</button></div></div>
+  </div>
+  <section class="step" hidden>
+   <label>Crema de relleno<select id="cream"></select></label>
+   <fieldset><legend>Detalles para pedir</legend><div id="decor"></div></fieldset>
+   <p class="muted">La imagen muestra el nombre. Confirmaremos los pisos y la decoración al cotizar.</p>
+   <div class="row"><button id="undo">Deshacer</button><button id="reset">Reiniciar diseño</button></div>
+  </section>
+  <section class="step" hidden><div class="recap"></div>
+   <div class="budget"><span>Valor del pedido</span><strong>Por cotizar</strong></div>
+   <small>La pastelería te confirmará el precio y la disponibilidad según el diseño y la fecha.</small>
+   <div class="orderbuttons"><button class="primary" id="apply">Cotizar este diseño ↗</button><button id="save">Guardar imagen ↓</button></div>
+  </section>
+  <button type="button" id="continue">Elegir decoración →</button>
+  <div class="status" role="status"></div>
+ </div>
+ <dialog id="ampliar" aria-label="Mi torta personalizada">
+  <div class="portrait-cake"><img class="confection" alt=""><img class="ink" alt=""></div>
+  <button id="close-preview" aria-label="Cerrar vista ampliada" autofocus>×</button>
+  <div class="photo-tools"><button id="edit-name">Editar nombre</button><button id="save-preview">Guardar imagen ↓</button></div>
+  <div role="status"></div>
+ </dialog>
 </section>
 <section id="regalo"></section>
 <section id="cotizar" aria-label="Pedir una cotización"></section>
